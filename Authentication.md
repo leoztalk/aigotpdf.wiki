@@ -1,0 +1,1 @@
+https://github.com/leoztalk/aigotpdf/wiki/
