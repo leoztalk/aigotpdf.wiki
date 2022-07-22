@@ -23,16 +23,16 @@ WebApp->aigotpdf.js: call getCertificate()
 
 aigotpdf.js->Browser plugin/extension:
 
-Browser plugin/extension->Signing token:
+Browser plugin/extension->AigotPDF Signing token:
 
-note right of Signing token:
+note right of AigotPDF Signing token:
   Read and return signing
   certificate from signing token
   connected to the user's
   computer
 end note
 
-Signing token->Browser plugin/extension:
+AigotPDF Signing token->Browser plugin/extension:
 Browser plugin/extension->aigotpdf.js:
 
 aigotpdf.js->WebApp:Return signer's certificate
@@ -55,15 +55,15 @@ WebApp->aigotpdf.js: call sign()
 
 aigotpdf.js->Browser plugin/extension:
 
-Browser plugin/extension->Signing token:
+Browser plugin/extension->AigotPDF Signing token:
 
-note right of Signing token:
+note right of AigotPDF Signing token:
   Send the hash to signing token
   (e.g. smartcard) and return the
   signature value
 end note
 
-Signing token->Browser plugin/extension:
+AigotPDF Signing token->Browser plugin/extension:
 Browser plugin/extension->aigotpdf.js:
 
 aigotpdf.js->WebApp:Signature value
